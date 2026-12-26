@@ -4,6 +4,13 @@ FilmClean 是一个给胶片翻拍和扫描照片清灰的小工具。冲洗、�
 
 > 实测中，自动清灰有时会改动原有景物的细节，痕迹通常不明显。对细节比较在意的照片，建议先放大复核，再酌情清理。
 
+## 下载 FilmClean 2.7.2
+
+- **[Mac · Apple 芯片](https://github.com/Yunduan1852/FilmClean/releases/download/v2.7.2/FilmClean-2.7.2-macOS-arm64.zip)**。解压 ZIP 后打开 FilmClean.app。当前版本为本地签名，尚未经过 Apple 公证。
+- **[Windows 10 / 11 x64](https://github.com/Yunduan1852/FilmClean/releases/download/v2.7.2/FilmClean-2.7.2-Windows-x64.zip)**。完整解压后运行 `FilmClean.cmd`。首次运行需要联网安装依赖，可用 `Check.cmd` 生成诊断日志，或用 `CPU.cmd` 测试 CPU 路径。
+
+[最新版与更新说明](https://github.com/Yunduan1852/FilmClean/releases/latest) · [SHA-256 校验文件](https://github.com/Yunduan1852/FilmClean/releases/download/v2.7.2/SHA256SUMS.txt)
+
 ## 一卷怎么处理
 
 把整卷照片导进去，先批量扫描。FilmClean 会标出黑点、白点、不规则污点和细毛。明显的灰可以勾选后一起修，漏掉的地方用画笔补。修完导出副本，原文件会保留。
@@ -51,13 +58,6 @@ FilmClean 是一个给胶片翻拍和扫描照片清灰的小工具。冲洗、�
 - [样片 1 · 使用差异（2:17）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-01.mp4)
 - [样片 2 · 使用体验（1:56）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-02.mp4)
 - [样片 3–7 · 总使用流程（4:26）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-03.mp4)
-
-## 下载
-
-前往本仓库的 [Releases](https://github.com/Yunduan1852/FilmClean/releases)，选择对应系统的安装包。
-
-- **Mac（Apple 芯片）**：解压 macOS ZIP，打开 FilmClean.app。当前版本为本地签名，尚未经过 Apple 公证。
-- **Windows 10 / 11 x64**：完整解压 Windows ZIP，再运行 `FilmClean.cmd`。首次运行需要联网安装依赖。可用 `Check.cmd` 生成诊断日志，或用 `CPU.cmd` 测试 CPU 路径。
 
 ## 能读什么，能导出什么？
 
