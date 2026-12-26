@@ -2,6 +2,8 @@
 
 FilmClean 是一个给胶片翻拍和扫描照片清灰的小工具。冲洗、晾干时沾上的灰尘和绒毛，在底片上有时不太显眼，翻拍后放大看就很明显。做这个工具，是为了少花些时间逐张找灰。
 
+> 实测中，自动清灰有时会改动原有景物的细节，痕迹通常不明显。对细节比较在意的照片，建议先放大复核，再酌情清理。
+
 ## 一卷怎么处理
 
 把整卷照片导进去，先批量扫描。FilmClean 会标出黑点、白点、不规则污点和细毛。明显的灰可以勾选后一起修，漏掉的地方用画笔补。修完导出副本，原文件会保留。
@@ -11,6 +13,20 @@ FilmClean 是一个给胶片翻拍和扫描照片清灰的小工具。冲洗、�
 ## 扫一卷要多久
 
 一次实测中，Mac mini M4（24 GB）用 V5 高速整卷模式、三张并行扫描 **35 张约 3000 万像素的 JPG，用了约 2 分 50 秒**。这个时间算到候选生成，复核、修复和导出另计。RAW 和 Windows 暂无同口径的测速。
+
+## 样片对比和使用录屏
+
+下图是同一位置的局部放大，**左边是修复前，右边是修复后**。
+
+![样片 1：树枝间白点的修复前后对比](media/comparison-01.jpg)
+
+![样片 7：浅色背景上的暗痕修复前后对比](media/comparison-07.jpg)
+
+三段完整录屏可以下载观看：
+
+- [样片 1 · 使用差异（2:17）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-01.mp4)
+- [样片 2 · 使用体验（1:56）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-02.mp4)
+- [样片 3–7 · 总使用流程（4:26）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-03.mp4)
 
 ## 下载
 
