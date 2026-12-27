@@ -110,6 +110,10 @@ FilmClean 并非仅为上游灰尘检测模型增加一个图形界面。我们�
 - **跨平台本地推理：** macOS 将模型主要推理部分转换为 Core ML，并实现分块预处理和批量调度；Windows 提供 ONNX/DirectML 加速路径。
 - **桌面产品工程：** 批量扫描、多图操作、候选复核、导出、授权以及版本更新，围绕完整的本地摄影后期工作流实现。
 
+## 开源工具
+
+部分通用工程工具以 Apache-2.0 单独开源，便于其他胶片与 RAW 工具复用：[FilmClean Labs](https://github.com/Yunduan1852/FilmClean-Labs)。目前包含 LCP 镜头配置解析与校正、Core Image RAW 桥、TIFF 局部写入，以及无 FFmpeg 的 OpenCV 构建与合规检查；不包含检测/修复核心、模型权重或授权系统。
+
 ## 上游模型与致谢
 
 FilmClean 使用 [gradusnikov 的 film-dust 项目](https://github.com/gradusnikov/film-dust) 的 V5（[v0.5.0](https://github.com/gradusnikov/film-dust/releases/tag/v0.5.0)，r17-ultra）和 V6（[v0.6.0](https://github.com/gradusnikov/film-dust/releases/tag/v0.6.0)，r22-dual）模型。原始权重来自上游。感谢上游作者的研究与开源贡献。
