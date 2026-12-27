@@ -1,0 +1,40 @@
+name: 功能建议
+description: 建议改进 FilmClean 或 labs/ 工具
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: 相关部分
+      options:
+        - FilmClean 桌面应用
+        - labs/ 工具（LCP / RAW / TIFF / 构建合规）
+        - 文档、许可说明或发布流程
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: 使用场景
+      description: 你想支持什么工作流或解决什么不便？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议的行为
+      description: 描述期望的界面、API 或 CLI，包括输入/输出和失败时的行为。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 考虑过的替代方案
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: 范围
+      options:
+        - label: 我理解 FilmClean 的检测/修复核心和模型权重是闭源专有部分；如果是工具建议，我会说明对应的 labs/ 模块。
+          required: true
