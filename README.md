@@ -1,52 +1,50 @@
-# FilmClean
+# FilmClean · 胶片清灰与修复
 
 [在爱发电支持云端 photography](https://ifdian.net/a/yunduan1852)
 
-FilmClean 是一个给胶片翻拍和扫描照片清灰的小工具。冲洗、晾干时沾上的灰尘和绒毛，在底片上有时不太显眼，翻拍后放大看就很明显。做这个工具，是为了少花些时间逐张找灰。
+FilmClean 是面向胶片翻拍与扫描照片的本地清灰软件。它将灰尘、绒毛等候选的自动检测、人工复核、局部修复和批量导出整合到一个非破坏式工作流中，减少逐张找灰的时间。照片处理在本机完成，无需上传原片。
 
-> 实测中，自动清灰有时会改动原有景物的细节，痕迹通常不明显。对细节比较在意的照片，建议先放大复核，再酌情清理。
+## 下载 FilmClean
 
-## 下载 FilmClean 2.7.2
+FilmClean 2.8.0 正式发行包正在进行最终封装检查。旧版安装包已停止下载，请以 [GitHub Releases](https://github.com/Yunduan1852/FilmClean/releases) 的最新正式发布为准。
 
-- **[Mac · Apple 芯片](https://github.com/Yunduan1852/FilmClean/releases/download/v2.7.2/FilmClean-2.7.2-macOS-arm64.zip)**。解压 ZIP 后打开 FilmClean.app。当前版本为本地签名，尚未经过 Apple 公证。
-- **[Windows 10 / 11 x64](https://github.com/Yunduan1852/FilmClean/releases/download/v2.7.2/FilmClean-2.7.2-Windows-x64.zip)**。完整解压后运行 `FilmClean.cmd`。首次运行需要联网安装依赖，可用 `Check.cmd` 生成诊断日志，或用 `CPU.cmd` 测试 CPU 路径。
+- macOS：Apple 芯片，当前尚未经过 Apple 公证。
+- Windows：Windows 10 / 11 x64。
 
-[最新版与更新说明](https://github.com/Yunduan1852/FilmClean/releases/latest) · [SHA-256 校验文件](https://github.com/Yunduan1852/FilmClean/releases/download/v2.7.2/SHA256SUMS.txt)
+### 免费版与 Pro
+
+2.8.0 免费版每台设备每天可联网导出 15 张 JPG（北京时间零点刷新），JPG 品质可选 1–100。FilmClean Pro 为 2.x 永久授权，可绑定两台电脑，支持全部导出格式、不限张数、精细模式及软件更新。联网用于授权及免费额度统计；照片处理在本机完成。
 
 ## 一卷怎么处理
 
-把整卷照片导进去，先批量扫描。FilmClean 会标出黑点、白点、不规则污点和细毛。明显的灰可以勾选后一起修，漏掉的地方用画笔补。修完导出副本，原文件会保留。
+1. **导入：** 拖入照片或文件夹。
+2. **扫描：** 综合扫描当前照片，或进行多选、整卷与选区扫描。
+3. **复核：** 点击候选框或右侧缩略图勾选、取消，漏掉的地方用污点笔或画笔补充。
+4. **修复与导出：** 修复勾选候选后，用前后对比检查效果，再导出副本，原文件不受影响。
 
-树枝、窗框和建筑纹理有时也会被识别成污点。软件会把一部分容易误判的候选归到「景物风险」，默认不勾选。这个功能还在试，纹理复杂或特别在意的照片，建议放大看一遍再修。
-
-## 操作方法和快捷键
-
-1. **导入。** 把照片拖进窗口，也可以用左上角的按钮添加照片或文件夹。
-2. **扫描。** 点「综合扫描」扫描当前照片。多选后可以一起扫，点「整卷扫描」则处理目录里的全部照片。只想查一块区域时，先用「选区」工具在图上拖框，再扫描。
-3. **复核。** 打开候选框显示，在「移动」模式下可以单击框来勾选或取消。右侧候选缩略图也可以单击勾选，右键会在画面里放大定位。漏掉的地方可以用「污点」点一下，或者用「画笔」沿着灰痕划过去。
-4. **修复并导出。** 点「修复勾选」，用对比模式拖动分界线检查前后效果，再点「导出副本」。
+复杂纹理、眼睛高光等画面细节仍可能误检，建议放大复核，不建议不经检查直接批量修复。
 
 | 操作 | 效果 |
 | --- | --- |
-| **Shift + 左键拖框** | 显示候选框时，反选与拖框相交的可见候选。已勾选的取消，未勾选的勾上。这个动作只改勾选状态，扫描范围用「选区」工具单独设置。 |
-| 滚轮 | 以鼠标位置为中心缩放画面。 |
-| 方向键 | 左／上切到上一张，右／下切到下一张。 |
-| 空格 | 切换单图和修复前后对比。 |
-| F | 让照片适应窗口。 |
-| V | 显示或隐藏候选框。 |
-| N | 切换正片预览。 |
-| ⌘Z（Mac）／Ctrl+Z（Windows） | 撤销。 |
-| ⌘O（Mac）／Ctrl+O（Windows） | 添加照片。 |
-| ⌘E（Mac）／Ctrl+E（Windows） | 打开导出副本窗口。 |
-| Enter／Esc | 裁切时应用／取消。平时按 Esc 回到「移动」工具。 |
+| Shift + 左键拖框 | 反选与拖框相交的可见候选 |
+| 滚轮 | 以鼠标位置为中心缩放 |
+| 方向键 | 切换照片 |
+| 空格 | 切换单图及修复前后对比 |
+| F | 适应窗口 |
+| V | 显示或隐藏候选框 |
+| N | 切换正片预览 |
+| ⌘Z / Ctrl+Z | 撤销 |
+| ⌘O / Ctrl+O | 添加照片 |
+| ⌘E / Ctrl+E | 导出副本 |
+| Enter / Esc | 应用或取消裁切 |
 
-## 扫一卷要多久
+## 整卷处理速度
 
-一次实测中，Mac mini M4（24 GB）用 V5 高速整卷模式、三张并行扫描 **35 张约 3000 万像素的 JPG，用了约 2 分 50 秒**。这个时间算到候选生成，复核、修复和导出另计。RAW 和 Windows 暂无同口径的测速。
+此前一次实测中，Mac mini M4（24 GB）用 V5 高速整卷模式、三张并行扫描 35 张约 3000 万像素 JPG，用时约 2 分 50 秒。仅统计候选生成，不含复核、修复及导出；不同设备、图片和扫描模式的耗时会有所不同。
 
-## 样片对比和使用录屏
+## 样片对比与使用录屏
 
-下面是样片 1–7 的完整画面对比。每组**左边是原片，右边是同一张照片的清灰副本**。
+以下每组左边为原片，右边为清灰副本。
 
 **样片 1**
 
@@ -76,49 +74,44 @@ FilmClean 是一个给胶片翻拍和扫描照片清灰的小工具。冲洗、�
 
 ![样片 7：左原片，右清灰副本](media/sample-07.jpg)
 
-三段完整录屏可以下载观看：
-
 - [样片 1 · 使用差异（2:17）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-01.mp4)
 - [样片 2 · 使用体验（1:56）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-02.mp4)
 - [样片 3–7 · 总使用流程（4:26）](https://github.com/Yunduan1852/FilmClean/releases/download/demo-media-v2.7.2/filmclean-demo-03.mp4)
 
-## 能读什么，能导出什么？
+## 图像格式与输出
 
-JPEG、PNG、TIFF 可以直接导入。RAW 可以试 ARW、CR2、CR3、NEF、RAF、RW2、ORF、DNG 等。同一个后缀下面也有不同的机型和压缩方式，能否打开看实际文件和平台解码器。
+支持 JPEG、PNG、TIFF 导入，并可尝试 ARW、CR2、CR3、NEF、RAF、RW2、ORF、DNG 等 RAW 格式，具体兼容性取决于实际机型和解码器。
 
-| 想导出什么 | 2.7.2 能做什么 |
+| Pro 导出格式 | 说明 |
 | --- | --- |
-| TIFF / PNG / JPEG | TIFF 可保留源位深。PNG 是 8 位，JPEG 是 8 位、品质 95。导出会另存副本。 |
-| 跟随原格式 | 普通图片跟随原格式。选到 RAW 时，输出的是 TIFF。 |
-| 马赛克 DNG（实验） | 符合条件的 Bayer RAW 可以导出马赛克 DNG。要接着进 NLP 或其他 RAW 软件，先挑一张自己的样片试。 |
-| 清灰后仍导出原厂 RAW（实验） | 目前只验证过 **Sony A7 IV 的横向、全画幅、14 位未压缩 ARW**。同机的压缩和无损压缩 ARW 也不在支持范围内。 |
+| TIFF / PNG / JPG | TIFF 可保留源位深，PNG 为 8 位，JPG 为 8 位且品质可调。 |
+| 跟随原格式 | 普通图片跟随原格式，RAW 输出 TIFF。 |
+| 马赛克 DNG（实验） | 符合条件的 Bayer RAW 可导出马赛克 DNG。请在目标 RAW 软件测试兼容性。 |
+| 原厂 RAW 副本（实验） | 已验证 Sony A7 IV 横向、全画幅、14 位未压缩 ARW；不代表所有 ARW 均支持。 |
 
-以后有合适的样片，会考虑加更多机型。RAW 能读进 FilmClean，和清完还能存回相机原格式，是两回事。
-
-## 镜头配置文件
-
-如果电脑上已经装了 Camera Raw 或 Lightroom 的 Adobe LCP，FilmClean 可以去本机的配置目录找。也可以把 LCP 放进 FilmClean 的 `LensProfiles` 目录，或直接手选。软件会用 RAW 里有的镜头型号、焦距和光圈来匹配。转接镜头认不出来就手选，畸变和暗角可以分开调。
+FilmClean 支持读取本机 Adobe LCP 镜头配置，也可手动选择配置文件，独立调整畸变和暗角。请始终保留原片。
 
 ## 反馈
 
-可以在 [Issues](https://github.com/Yunduan1852/FilmClean/issues) 提交问题，附上系统、FilmClean 版本、显卡（Windows）、操作步骤和第一条报错。请勿上传未经授权的客片。
+欢迎在 [Issues](https://github.com/Yunduan1852/FilmClean/issues) 反馈问题，附上系统、版本、显卡（Windows）、操作步骤和报错。请勿上传未经授权的客片。
 
 QQ 胶片交流群：1057663689
 
-## 检测模型与致谢
+## FilmClean 的开发工作
 
-FilmClean 的 V5、V6 灰尘检测模型来自 [gradusnikov 的 film-dust 项目](https://github.com/gradusnikov/film-dust)：
+FilmClean 并非仅为上游灰尘检测模型增加一个图形界面。我们围绕真实胶片冲洗、翻拍和扫描流程，独立设计并实现了从候选生成、人工复核、图像修复到批量处理、高位深输出的完整桌面工作流。
 
-- **V5**：[上游 v0.5.0](https://github.com/gradusnikov/film-dust/releases/tag/v0.5.0) 的 `r17-ultra`。
-- **V6**：[上游 v0.6.0](https://github.com/gradusnikov/film-dust/releases/tag/v0.6.0) 的 `r22-dual`。
+- **胶片专用检测流程：** 明暗双向推理，结合细毛、白点和小污点补查；高速整卷预扫与原尺寸精细检查结合，兼顾效率和细节。
+- **画面细节保护：** 结合局部纹理、边缘与候选形态识别景物风险，引入人脸及眼部保护，尽量减少眼睛高光等细节的误修，提供人工复核机制。
+- **局部修复与颗粒保留：** 污点笔、画笔、候选框选、撤销和邻域取样修复，尽量保留胶片颗粒与画面纹理。
+- **原始影像工作流：** RAW 解码、正负片预览、16 位 TIFF、Bayer 马赛克 DNG 及特定 Sony 未压缩 ARW 副本输出；集成镜头配置矫正、裁切及非破坏式导出。
+- **跨平台本地推理：** macOS 将模型主要推理部分转换为 Core ML，并实现分块预处理和批量调度；Windows 提供 ONNX/DirectML 加速路径。
+- **桌面产品工程：** 批量扫描、多图操作、候选复核、导出、授权以及版本更新，围绕完整的本地摄影后期工作流实现。
 
-V5、V6 的原始权重来自上游，本版本没有重新训练权重。Windows 使用上游 ONNX 模型，通过 DirectML 加速。macOS 将模型的主要推理部分转换为 Core ML，并加入分块预处理和批量推理。
+## 上游模型与致谢
 
-FilmClean 在上游模型之上调整了整套检测流程：
+FilmClean 使用 [gradusnikov 的 film-dust 项目](https://github.com/gradusnikov/film-dust) 的 V5（[v0.5.0](https://github.com/gradusnikov/film-dust/releases/tag/v0.5.0)，r17-ultra）和 V6（[v0.6.0](https://github.com/gradusnikov/film-dust/releases/tag/v0.6.0)，r22-dual）模型。原始权重来自上游，本版本未重新训练这些权重。感谢上游作者的研究与开源贡献。
 
-- **明暗双向检测。** 对正片分别检测原图和反相后的输入，把明暗两路候选合在一起，补查单一路径容易漏掉的白点。
-- **高速整卷与原尺寸补查。** 大图先缩放后走模型，再从原尺寸图像补查细小和不规则的污点。需要仔细检查时，可以切换到全分辨率扫描。
-- **景物保护与局部修复。** 结合候选周围的边缘和纹理，将疑似树枝、窗框等画面细节单列为「景物风险」。修复时从邻近区域取样，尽量保住底片颗粒。
+上游资料引用的训练数据包括 D. Ivanova、J. Williamson 和 P. Henderson 的 [FILM-AA](https://doi.org/10.6084/m9.figshare.21803292.v1)。安装包附 models/NOTICE.txt；上游第三方许可说明见 [THIRD_PARTY_LICENSES.md](https://github.com/gradusnikov/film-dust/blob/main/THIRD_PARTY_LICENSES.md)。
 
-
-上游资料引用的训练数据包括 D. Ivanova、J. Williamson 和 P. Henderson 的 [FILM-AA](https://doi.org/10.6084/m9.figshare.21803292.v1)。安装包内附 `models/NOTICE.txt`，上游第三方许可说明见 [THIRD_PARTY_LICENSES.md](https://github.com/gradusnikov/film-dust/blob/main/THIRD_PARTY_LICENSES.md)。
+FilmClean 的付费授权面向上述独立开发的桌面软件、工作流集成、图像处理与持续维护，不将上游开放模型的权重宣称为自研成果，也不限制用户依照其原有许可使用上游项目。
