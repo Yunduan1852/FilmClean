@@ -4,6 +4,8 @@
 
 FilmClean 是面向胶片翻拍与扫描照片的本地清灰软件。它将灰尘、绒毛等候选的自动检测、人工复核、局部修复和批量导出整合到一个非破坏式工作流中，减少逐张找灰的时间。照片处理在本机完成，无需上传原片。
 
+**支持负片，正片，甚至数码照片，只要是图片就行哦！**
+
 ## 下载 FilmClean 2.8.0
 
 - **[macOS · Apple 芯片](https://github.com/Yunduan1852/FilmClean/releases/download/v2.8.0/FilmClean-2.8.0-macOS-arm64.zip)**：下载 ZIP，解压后打开 FilmClean.app。尚未经过 Apple 公证。
