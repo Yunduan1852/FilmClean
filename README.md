@@ -112,7 +112,7 @@ FilmClean 并非仅为上游灰尘检测模型增加一个图形界面。我们�
 
 ## 开源工具
 
-部分通用工程工具以 Apache-2.0 随主仓库开源，位于 [labs/](labs/) 目录，说明见 [labs/README.md](labs/README.md)。目前包含 LCP 镜头配置解析与校正、Core Image RAW 桥、TIFF 局部写入，以及无 FFmpeg 的 OpenCV 构建与合规检查；不包含检测/修复核心、模型权重或授权系统。
+部分通用工程工具以 Apache-2.0 随主仓库开源，位于 [labs/](labs/) 目录，说明见 [labs/README.md](labs/README.md)。目前包含 LCP 镜头配置解析与校正、Core Image RAW 桥、TIFF 局部写入，以及无 FFmpeg 的 OpenCV 构建与合规检查，后续随更新陆续开源；
 
 ## 上游模型与致谢
 
