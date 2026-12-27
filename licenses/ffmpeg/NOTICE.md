@@ -1,10 +1,20 @@
 # FFmpeg 随包组件说明
 
-FilmClean 本身不调用 FFmpeg 处理视频。两个安装包里的 FFmpeg 来自 OpenCV 的 Python 预编译包，但许可状态不同，需要分开处理。
+FilmClean 本身不调用 FFmpeg 处理视频。两个平台的状况不同，下面分开说明。
 
-## macOS 2.8.0（当前不满足闭源分发条件）
+## macOS 2.8.0（当前线上资产：不包含 FFmpeg）
 
-`FilmClean-2.8.0.app/Contents/Resources/cv2/.dylibs/` 中随 OpenCV 5.0.0.93 附带了以下 FFmpeg 库：
+2026-12-27 起，线上 v2.8.0 的 macOS ZIP 已替换为由 OpenCV 5.0.0 源码自建的版本：
+
+- 构建时设置 `WITH_FFMPEG=OFF`，未构建 videoio/highgui；
+- 当前 ZIP 内不存在 FFmpeg 库文件，也不存在 `--enable-gpl` 等 GPL 构建标记；
+- 当前 macOS ZIP 的 SHA-256 为 `3d66f46df19a651a513ed0bf60166e5f8ba0b9c76904dcbcc3372a8ac26fe05e`。
+
+当前 macOS 包中的 OpenCV 及其自带的开放源码组件见 [../opencv-clean-5.0.0/](../opencv-clean-5.0.0/)。
+
+### 历史：替换前的旧 macOS 2.8.0 包
+
+替换前的 macOS ZIP 中，`FilmClean-2.8.0.app/Contents/Resources/cv2/.dylibs/` 曾包含由 opencv-python 5.0.0.93 轮子带入的 FFmpeg 7.1.1 库：
 
 - `libavcodec.61.19.101.dylib`
 - `libavdevice.61.3.100.dylib`
@@ -15,23 +25,13 @@ FilmClean 本身不调用 FFmpeg 处理视频。两个安装包里的 FFmpeg 来
 - `libswresample.5.3.100.dylib`
 - `libswscale.8.3.100.dylib`
 
-对正式发布的 macOS ZIP 内二进制文件做字符串检查，可以看到：
+该 FFmpeg 7.1.1 是按 **GPLv3-or-later** 配置编译的（`--enable-gpl --enable-version3`，`libavcodec license: GPL version 3 or later`）。对于闭源分发的产品，这属于需要处理的结构性许可问题；仅补许可文本并不足够。该旧包（SHA-256 `20e7610c…`）已不再由 Release 提供，**不应继续转发或重新分发**。GPLv3 全文仍作为历史资料保留在 [../common/GPL-3.0.txt](../common/GPL-3.0.txt)。
 
-```text
-FFmpeg version 7.1.1
---enable-gpl ... --enable-version3
-libavcodec license: GPL version 3 or later
-```
-
-也就是说，这个 FFmpeg 7.1.1 是按 **GPLv3-or-later** 配置编译的。GPLv3 全文见 [GPL-3.0](../common/GPL-3.0.txt)，FFmpeg 的致谢与第三方声明同时收录在 [OpenCV 包的 LICENSE-3RD-PARTY.txt](../opencv-python/5.0.0.93-macOS-LICENSE-3RD-PARTY.txt) 中。
-
-相关源码：
+相关源码（历史）：
 
 - FFmpeg 7.1.1：<https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz>
 - OpenCV 的 Python 打包与 FFmpeg 构建配方：<https://github.com/opencv/opencv-python>
 - FFmpeg 许可说明：<https://ffmpeg.org/legal.html>
-
-**状态：待解决。** FilmClean 2.8.0 的闭源 macOS 包内嵌了 GPLv3 版 FFmpeg。即使本仓库补齐许可文本和源码链接，也不等于 GPLv3 对闭源整体分发的义务已经处理完毕。需要在 2.8.1 中改用不包含 FFmpeg 的 OpenCV（或确定采用 LGPL 兼容的 FFmpeg 构建），重新打包并回归测试。在此之前，不应把 macOS 2.8.0 视为已完成 GPL 合规的版本。
 
 ## Windows 2.8.0（LGPL 2.1 或更高版本）
 
@@ -51,11 +51,4 @@ libavformat license: LGPL version 2.1 or later
 - FFmpeg 4.4.6：<https://ffmpeg.org/releases/ffmpeg-4.4.6.tar.xz>
 - opencv-python 的构建配方：<https://github.com/opencv/opencv-python>
 
-对 LGPL 组件的义务仍需在安装包内提供对应许可文本与源码获取方式；本仓库的许可文件需要随下一个 Windows 构建一并进入安装目录。
-
-## 建议的修复顺序
-
-1. 在 macOS 侧重新构建 OpenCV，关闭 `WITH_FFMPEG`，或使用确定是 LGPL 许可的 FFmpeg 构建。
-2. 同时确认没有其他 OpenCV 自带库、插件或传递依赖把 GPL 组件带入安装包。
-3. 对 macOS 与 Windows 的最终安装包做回归测试，确保照片导入、RAW 解码、导出流程不受影响。
-4. 发布 2.8.1 时，将本目录的许可文本一并打入安装包，并在软件内的第三方许可页面呈现。
+对 LGPL 组件的义务仍需在 Windows 安装包内提供对应许可文本与源码获取方式；本仓库的许可文件需要随下一个 Windows 构建一并进入安装目录。

@@ -1,0 +1,19 @@
+OpenCV version: 5.0.0
+Source: https://github.com/opencv/opencv/archive/refs/tags/5.0.0.tar.gz
+Source SHA-256: b0528f5a1d379d59d4701cb28c36e22214cc51cf64594e5b56f2d3e6c0233095
+Native extension built (UTC): 2026-12-27T15:18:05Z
+Architecture: arm64, deployment target 15.0
+Compiler: Apple clang version 21.0.0 (clang-2100.5.3.3)
+Build list: core imgproc photo objdetect dnn python3 (dependencies: features flann geometry)
+WITH_FFMPEG=OFF; videoio and highgui not built
+Build options: BUILD_SHARED_LIBS=OFF WITH_OPENCL=OFF WITH_METAL=OFF WITH_IPP=OFF WITH_OPENEXR=OFF WITH_WEBP=OFF WITH_OPENJPEG=OFF WITH_JASPER=OFF WITH_QUIRC=OFF
+CMake: 4.5.2
+ninja: 1.13.2.git.kitware.jobserver-pipe-1
+Python: 3.14.6
+numpy headers: 2.5.5
+Dynamic dependencies of cv2 extension: Accelerate.framework, libc++.1.dylib, libSystem.B.dylib only
+FFmpeg libraries in package: none
+FFmpeg compile markers in cv2 extension: none
+Parity: 42/42 OpenCV operator outputs identical to old opencv-python 5.0.0.93 wheel (remap, resize, inpaint, YuNet, morphology, contours, findContours, etc.)
+Build recipe: licensing/tools/build_opencv_macos_noffmpeg.sh (same configuration)
+cv2 native SHA-256: 02c6f072db0c40d5975a559e956513b2719217e326384a2d7711950781927c55
