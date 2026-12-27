@@ -117,3 +117,9 @@ FilmClean 使用 [gradusnikov 的 film-dust 项目](https://github.com/gradusnik
 上游资料引用的训练数据包括 D. Ivanova、J. Williamson 和 P. Henderson 的 [FILM-AA](https://doi.org/10.6084/m9.figshare.21803292.v1)。安装包附 models/NOTICE.txt；上游第三方许可说明见 [THIRD_PARTY_LICENSES.md](https://github.com/gradusnikov/film-dust/blob/main/THIRD_PARTY_LICENSES.md)。
 
 FilmClean 的付费授权面向上述独立开发的桌面软件、工作流集成、图像处理与持续维护，不将上游开放模型的权重宣称为自研成果，也不限制用户依照其原有许可使用上游项目。
+
+## 第三方组件与许可
+
+FilmClean 使用 Qt / PySide6、LibRaw、ONNX Runtime、OpenCV 等第三方组件。各组件的版本、许可协议、版权声明、许可全文与对应源码获取方式见 [第三方许可清单](THIRD_PARTY_LICENSES.md)（全文收录在 [licenses/](licenses/)）。
+
+FilmClean 的商业授权仅针对其自研部分，不限制用户依照第三方组件许可享有的权利。当前 2.8.0 仍待处理的许可事项——包括 macOS 2.8.0 安装包中由 OpenCV 带入的 GPL 版 FFmpeg、V5 / V6 模型权重的训练数据授权确认，以及安装包内许可文件的补齐——已在该清单末尾如实列出。

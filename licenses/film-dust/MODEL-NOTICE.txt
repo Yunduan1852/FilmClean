@@ -1,0 +1,7 @@
+film-dust by gradusnikov https://github.com/gradusnikov/film-dust
+v5 r17-ultra v0.5.0 and v6 r22-dual v0.6.0, original ONNX and manifests.
+Core ML bodies extracted with ONNX Runtime. Shared log and clip stages.
+Training data attribution: D. Ivanova, J. Williamson, P. Henderson,
+Simulating analogue film damage to analyse and improve artefact restoration on high-resolution scans, 2023. https://doi.org/10.1111/cgf.14749
+FILM-AA https://doi.org/10.6084/m9.figshare.21803292.v1
+See upstream THIRD_PARTY_LICENSES.md for dataset redistribution limitations.
