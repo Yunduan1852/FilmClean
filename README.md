@@ -6,16 +6,25 @@ FilmClean 是面向胶片翻拍与扫描照片的本地清灰软件。它将灰�
 
 **支持负片，正片，甚至数码照片，只要是图片就行哦！**
 
-## 下载 FilmClean 2.8.0
+## 下载 FilmClean 2.8.1
 
-- **[macOS · Apple 芯片](https://github.com/Yunduan1852/FilmClean/releases/download/v2.8.0/FilmClean-2.8.0-macOS-arm64.zip)**：下载 ZIP，解压后打开 FilmClean.app。尚未经过 Apple 公证。
-- **[Windows 10 / 11 x64](https://github.com/Yunduan1852/FilmClean/releases/download/v2.8.0/FilmClean-2.8.0-Windows-x64-Setup.exe)**：运行安装程序。尚未进行系统级代码签名。
+- **[macOS · Apple 芯片](https://github.com/Yunduan1852/FilmClean/releases/download/v2.8.1/FilmClean-2.8.1-macOS-arm64.zip)**：下载 ZIP，解压后打开 FilmClean.app。尚未经过 Apple 公证。
+- **[Windows 10 / 11 x64](https://github.com/Yunduan1852/FilmClean/releases/download/v2.8.1/FilmClean-2.8.1-Windows-x64-Setup.exe)**：运行安装程序。尚未进行系统级代码签名。
 
-[最新版与更新说明](https://github.com/Yunduan1852/FilmClean/releases/latest) · [SHA-256 校验文件](https://github.com/Yunduan1852/FilmClean/releases/download/v2.8.0/SHA256SUMS.txt)
+[最新版与更新说明](https://github.com/Yunduan1852/FilmClean/releases/latest) · [SHA-256 校验文件](https://github.com/Yunduan1852/FilmClean/releases/download/v2.8.1/SHA256SUMS.txt)
+
+### 2.8.1 更新说明
+
+- **误清回撤**：除尘后框选误修区域，松开鼠标即可恢复框内原始纹理。支持连续框选和单次撤销。
+- **TIFF 兼容**：扩展部分 LZW、Deflate 无损压缩及方向标签的 16 位 RGB TIFF 支持，涵盖 .tif 和 .tiff。读取失败时在画布提示原因。
+- **更多图片格式**：保留原有导入格式，新增静态 WebP、BMP、AVIF。
+- **免费版手动更新**：免费版可点击“检查更新”并下载经过签名校验的更新。Pro 版继续支持后台定期检查。
+
+旧版免费用户需先手动下载安装一次 2.8.1。Windows 下载后确认启动安装程序，macOS 下载后解压并替换旧应用。请先导出正在处理的照片。
 
 ### 免费版与 Pro
 
-2.8.0 免费版每台设备每天可联网导出 15 张 JPG（近期活动改到100张！），JPG 品质可选 1–100。FilmClean Pro 为 2.x 永久授权，可绑定两台电脑，支持全部导出格式、不限张数、精细模式及软件更新。联网用于授权及免费额度统计；照片处理在本机完成。
+免费版每台设备每天可联网导出 15 张 JPG（近期活动改到100张！），JPG 品质可选 1–100。FilmClean Pro 为 2.x 永久授权，可绑定两台电脑，支持全部导出格式、不限张数、精细模式。免费版可手动检查、下载和安装更新，Pro 版另支持后台定期检查。联网用于授权及免费额度统计；照片处理在本机完成。
 
 ## 一卷怎么处理
 
