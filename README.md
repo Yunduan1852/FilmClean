@@ -12,7 +12,7 @@ FilmClean 是一款在本机运行的照片清灰与修复工具，支持胶片�
 
 | 系统 | 文件名结尾 | 安装方式 |
 | --- | --- | --- |
-| macOS · Apple 芯片 | `macOS-arm64.zip` | 解压后打开 FilmClean 应用。应用尚未经过 Apple 公证。 |
+| macOS · Apple 芯片 | `macOS-arm64.dmg` | 打开 DMG 后把 FilmClean 拖入应用程序文件夹。应用尚未经过 Apple 公证。 |
 | Windows 10 / 11 · x64 | `Windows-x64-Setup.exe` | 下载并运行安装程序。安装程序尚未进行系统级代码签名。 |
 
 如需核对安装包，请下载[最新正式版的 SHA-256 校验文件](https://github.com/Yunduan1852/FilmClean/releases/latest/download/SHA256SUMS.txt)。
