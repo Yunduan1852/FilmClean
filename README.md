@@ -4,14 +4,18 @@
 
 FilmClean 是一款在本机运行的照片清灰与修复工具，支持胶片翻拍、扫描文件和数码照片。软件检测灰尘、细毛和划痕，用户可以按类别复核检测结果，手动指定保护区域，并将修复结果导出为副本。
 
-[样片对比与操作录屏](#样片对比与使用录屏) · [2.9.0 更新说明](https://github.com/Yunduan1852/FilmClean/releases/tag/v2.9.0)
+**[下载最新正式版与查看更新说明](https://github.com/Yunduan1852/FilmClean/releases/latest)** · [操作流程](#操作流程) · [样片对比与使用录屏](#样片对比与使用录屏)
 
-## 下载 FilmClean 2.9.0
+## 下载与安装
 
-- **[macOS · Apple 芯片](https://github.com/Yunduan1852/FilmClean/releases/download/v2.9.0/FilmClean-2.9.0-macOS-arm64.zip)**：下载 ZIP，解压后打开 FilmClean.app。尚未经过 Apple 公证。
-- **[Windows 10 / 11 x64](https://github.com/Yunduan1852/FilmClean/releases/download/v2.9.0/FilmClean-2.9.0-Windows-x64-Setup.exe)**：运行安装程序。尚未进行系统级代码签名。
+打开[最新发布页](https://github.com/Yunduan1852/FilmClean/releases/latest)，在 **Assets** 中按系统选择安装包。
 
-[最新版与更新说明](https://github.com/Yunduan1852/FilmClean/releases/latest) · [SHA-256 校验文件](https://github.com/Yunduan1852/FilmClean/releases/download/v2.9.0/SHA256SUMS.txt)
+| 系统 | 文件名结尾 | 安装方式 |
+| --- | --- | --- |
+| macOS · Apple 芯片 | `macOS-arm64.zip` | 解压后打开 FilmClean 应用。应用尚未经过 Apple 公证。 |
+| Windows 10 / 11 · x64 | `Windows-x64-Setup.exe` | 下载并运行安装程序。安装程序尚未进行系统级代码签名。 |
+
+如需核对安装包，请下载[最新正式版的 SHA-256 校验文件](https://github.com/Yunduan1852/FilmClean/releases/latest/download/SHA256SUMS.txt)。
 
 ## 操作流程
 
@@ -42,7 +46,7 @@ FilmClean 是一款在本机运行的照片清灰与修复工具，支持胶片�
 
 ## 整卷处理速度
 
-此前一次实测中，Mac mini M4（24 GB）用 V5 高速整卷模式、三张并行扫描 35 张约 3000 万像素 JPG，用时约 2 分 50 秒。仅统计候选生成，不含复核、修复及导出；不同设备、图片和扫描模式的耗时会有所不同。
+此前一次实测中，Mac mini M4（24 GB）用高速整卷模式、三张并行扫描 35 张约 3000 万像素 JPG，用时约 2 分 50 秒。仅统计候选生成，不含复核、修复及导出；不同设备、图片和扫描模式的耗时会有所不同。
 
 ## 样片对比与使用录屏
 
@@ -116,7 +120,7 @@ FilmClean 并非仅为上游灰尘检测模型增加一个图形界面。我们�
 
 ## 上游模型与致谢
 
-FilmClean 使用 [gradusnikov 的 film-dust 项目](https://github.com/gradusnikov/film-dust) 的 V5（[v0.5.0](https://github.com/gradusnikov/film-dust/releases/tag/v0.5.0)，r17-ultra）和 V6（[v0.6.0](https://github.com/gradusnikov/film-dust/releases/tag/v0.6.0)，r22-dual）模型。原始权重来自上游。感谢上游作者的研究与开源贡献。
+FilmClean 使用 [gradusnikov 的 film-dust 项目](https://github.com/gradusnikov/film-dust) 提供的模型与原始权重。感谢上游作者的研究与开源贡献。
 
 上游资料引用的训练数据包括 D. Ivanova、J. Williamson 和 P. Henderson 的 [FILM-AA](https://doi.org/10.6084/m9.figshare.21803292.v1)。安装包附 models/NOTICE.txt；上游第三方许可说明见 [THIRD_PARTY_LICENSES.md](https://github.com/gradusnikov/film-dust/blob/main/THIRD_PARTY_LICENSES.md)。
 
@@ -126,4 +130,4 @@ FilmClean 的付费授权面向上述独立开发的桌面软件、工作流集�
 
 FilmClean 使用 Qt / PySide6、LibRaw、ONNX Runtime、OpenCV 等第三方组件。各组件的版本、许可协议、版权声明、许可全文与对应源码获取方式见 [第三方许可清单](THIRD_PARTY_LICENSES.md)（全文收录在 [licenses/](licenses/)）。
 
-FilmClean 的商业授权仅针对其自研部分，不限制用户依照第三方组件许可享有的权利。macOS 2.8.0 的下载包已改为从 OpenCV 5.0.0 源码构建的无 FFmpeg 版本（2026-12-27 替换线上资产）；当前仍待处理的事项——包括 V5 / V6 模型权重的训练数据授权确认，以及安装包内部分第三方许可文本和软件内许可页的完善——已在该清单末尾如实列出。
+FilmClean 的商业授权仅针对其自研部分，不限制用户依照第三方组件许可享有的权利。macOS 安装包使用从源码构建的无 FFmpeg 版 OpenCV。模型权重的训练数据授权确认、安装包内第三方许可文本及软件内许可页的完善情况，详见上述清单末尾。
